@@ -1,0 +1,117 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 1.1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.cardTitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.skillsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.skillItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.skillInfo {
+    width: 120px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+}
+
+.skillCount {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+
+.barTrack {
+    flex: 1;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.barFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    border-radius: 6px;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.trendIndicator {
+    width: 60px;
+    text-align: right;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.positive {
+    color: var(--success);
+}
+
+.negative {
+    color: var(--danger);
+}
+
+.aiInsight {
+    background: rgba(20, 184, 166, 0.1);
+    border: 1px solid rgba(20, 184, 166, 0.2);
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    gap: 1rem;
+}
+
+.aiIcon {
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.aiText {
+    color: #e2e8f0;
+    line-height: 1.6;
+}
